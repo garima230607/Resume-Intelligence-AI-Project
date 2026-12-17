@@ -1,0 +1,3 @@
+Job Title: Junior Machine Learning Engineer
+Requirements:
+We are looking for a motivated Junior Machine Learning Engineer with strong skills in Python, SQL, Pandas, NumPy, and Scikit-Learn. Experience with Natural Language Processing (NLP), Deep Learning (PyTorch or TensorFlow), Git, Docker, and cloud platforms (AWS or GCP) is highly desirable. The candidate will build predictive models, preprocess large datasets, and deploy REST APIs using FastAPI or Flask.
